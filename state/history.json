@@ -1418,5 +1418,15 @@
     "media_id": "18103145975647422",
     "type": "news",
     "format": "reels"
+  },
+  {
+    "ts": "2026-11-29T10:08:04.122926+00:00",
+    "link": "https://www.haberturk.com/ekonomi/vergi-alacaklarinda-faiz-indirimi-3930980",
+    "title": "Vergi borçlarına faiz indirimi",
+    "headline": "VERGİ BORÇLARI YAPILANDIRMASINDA TECİL FAİZİ DÜŞÜRÜLDÜ",
+    "image": "posts/20261129-1301.jpg",
+    "media_id": "18113934038221855",
+    "type": "news",
+    "format": "reels"
   }
 ]
