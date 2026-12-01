@@ -1498,5 +1498,15 @@
     "media_id": "17961366948052600",
     "type": "rates",
     "format": "reels"
+  },
+  {
+    "ts": "2026-12-01T10:05:03.035000+00:00",
+    "link": "https://www.haberturk.com/ekonomi/son-dakika-turkiye-ekonomisi-yuzde-3-buyudu-3931402",
+    "title": "Türkiye ekonomisi yüzde 3 büyüdü",
+    "headline": "TÜRKİYE EKONOMİSİ ÜÇÜNCÜ ÇEYREKTE YÜZDE 3 BÜYÜDÜ",
+    "image": "posts/20261201-1301.jpg",
+    "media_id": "18111418151214308",
+    "type": "news",
+    "format": "reels"
   }
 ]
