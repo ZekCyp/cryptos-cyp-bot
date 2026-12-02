@@ -1528,5 +1528,15 @@
     "media_id": "18200576368393408",
     "type": "news",
     "format": "reels"
+  },
+  {
+    "ts": "2026-12-02T06:02:39.933939+00:00",
+    "link": "",
+    "title": "Kapanış özeti 2026-12-01",
+    "headline": "DÜNÜ NASIL KAPATTIK · 1 ARALIK SALI",
+    "image": "posts/20261202-0901.jpg",
+    "media_id": "17876122299644876",
+    "type": "rates",
+    "format": "reels"
   }
 ]
