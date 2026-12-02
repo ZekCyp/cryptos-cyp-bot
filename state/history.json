@@ -1538,5 +1538,15 @@
     "media_id": "17876122299644876",
     "type": "rates",
     "format": "reels"
+  },
+  {
+    "ts": "2026-12-02T10:06:54.346005+00:00",
+    "link": "https://www.haberturk.com/ekonomi/bakan-simsek-londra-da-msci-heyetiyle-gorustu-yol-haritasini-paylasti-3931706",
+    "title": "Bakan Şimşek, MSCI heyetiyle görüştü",
+    "headline": "BAKAN ŞİMŞEK MSCI HEYETİYLE LONDRA'DA GÖRÜŞTÜ",
+    "image": "posts/20261202-1301.jpg",
+    "media_id": "17915102343585491",
+    "type": "news",
+    "format": "reels"
   }
 ]
