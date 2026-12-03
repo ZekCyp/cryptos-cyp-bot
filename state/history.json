@@ -1578,5 +1578,15 @@
     "media_id": "18036467369857112",
     "type": "rates",
     "format": "reels"
+  },
+  {
+    "ts": "2026-12-03T10:07:25.799608+00:00",
+    "link": "https://www.haberturk.com/ekonomi/son-dakika-kasim-ayi-enflasyonu-aciklandi-3932006",
+    "title": "Kasım ayı enflasyonu açıklandı",
+    "headline": "TÜRKİYE İSTATİSTİK KURUMU KASIM AYI ENFLASYONUNU AÇIKLADI",
+    "image": "posts/20261203-1301.jpg",
+    "media_id": "18122640358784737",
+    "type": "news",
+    "format": "reels"
   }
 ]
