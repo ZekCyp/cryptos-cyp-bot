@@ -1598,5 +1598,15 @@
     "media_id": "18057838367593037",
     "type": "news",
     "format": "reels"
+  },
+  {
+    "ts": "2026-12-03T18:05:32.134246+00:00",
+    "link": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
+    "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
+    "headline": "BITCOIN FİYATI İKİ YILIN EN DÜŞÜK SEVİYESİNE GERİLEDİ",
+    "image": "posts/20261203-2101.jpg",
+    "media_id": "17884742961543247",
+    "type": "news",
+    "format": "reels"
   }
 ]
