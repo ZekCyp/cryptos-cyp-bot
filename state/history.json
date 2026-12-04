@@ -1638,5 +1638,15 @@
     "media_id": "17922952755527322",
     "type": "news",
     "format": "reels"
+  },
+  {
+    "ts": "2026-12-04T18:12:08.361496+00:00",
+    "link": "https://www.aa.com.tr/tr/ekonomi/tcmb-kasim-ayi-fiyat-gelismeleri-raporunu-yayimladi/4148217",
+    "title": "TCMB, Kasım Ayı Fiyat Gelişmeleri Raporu'nu yayımladı",
+    "headline": "TCMB KASIM AYI ENFLASYON RAPORUNU YAYIMLADI",
+    "image": "posts/20261204-2101.jpg",
+    "media_id": "18121748870611964",
+    "type": "news",
+    "format": "reels"
   }
 ]
