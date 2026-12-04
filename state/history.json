@@ -1608,5 +1608,15 @@
     "media_id": "17884742961543247",
     "type": "news",
     "format": "reels"
+  },
+  {
+    "ts": "2026-12-04T06:02:20.188290+00:00",
+    "link": "",
+    "title": "Kapanış özeti 2026-12-03",
+    "headline": "DÜNÜ NASIL KAPATTIK · 3 ARALIK PERŞEMBE",
+    "image": "posts/20261204-0901.jpg",
+    "media_id": "18479657116185460",
+    "type": "rates",
+    "format": "reels"
   }
 ]
