@@ -1698,5 +1698,15 @@
     "media_id": "17904236235612003",
     "type": "news",
     "format": "reels"
+  },
+  {
+    "ts": "2026-12-06T15:06:05.454364+00:00",
+    "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+    "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+    "headline": "ABD BORSALARI 23/5 İŞLEM SAATLERİNE GEÇİYOR",
+    "image": "posts/20261206-1800.jpg",
+    "media_id": "18352748518285142",
+    "type": "news",
+    "format": "reels"
   }
 ]
