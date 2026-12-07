@@ -1728,5 +1728,15 @@
     "media_id": "18134478779310645",
     "type": "news",
     "format": "reels"
+  },
+  {
+    "ts": "2026-12-07T10:07:04.584856+00:00",
+    "link": "https://www.aa.com.tr/tr/ekonomi/bitcoin-yapay-zeka-ve-kuantum-endisesiyle-sarsilmasinin-ardindan-toparlanma-arayisinda/4150075",
+    "title": "Bitcoin, \"yapay zeka ve kuantum\" endişesiyle sarsılmasının ardından toparlanma arayışında",
+    "headline": "BITCOIN KUANTUM ENDİŞELERİNİN ARDINDAN TOPARLANMA ARAYIŞINDA",
+    "image": "posts/20261207-1301.jpg",
+    "media_id": "18154883617555129",
+    "type": "news",
+    "format": "reels"
   }
 ]
