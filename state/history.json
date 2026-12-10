@@ -1858,5 +1858,15 @@
     "media_id": "18132966241883288",
     "type": "news",
     "format": "reels"
+  },
+  {
+    "ts": "2026-12-10T18:05:55.032640+00:00",
+    "link": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation",
+    "title": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
+    "headline": "ABD ENFLASYONU VE FED POLİTİKASI BITCOIN'İ DÜŞÜRDÜ",
+    "image": "posts/20261210-2101.jpg",
+    "media_id": "18119250164173362",
+    "type": "news",
+    "format": "reels"
   }
 ]
