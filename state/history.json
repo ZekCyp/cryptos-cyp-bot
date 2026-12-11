@@ -1878,5 +1878,15 @@
     "media_id": "18348565936260308",
     "type": "rates",
     "format": "reels"
+  },
+  {
+    "ts": "2026-12-11T10:06:16.867675+00:00",
+    "link": "https://www.haberturk.com/ekonomi/piyasanin-yil-sonu-enflasyon-beklentisi-dustu-3934130",
+    "title": "Piyasanın yıl sonu enflasyon beklentisi düştü",
+    "headline": "PİYASANIN YIL SONU ENFLASYON BEKLENTİSİ GERİLEDİ",
+    "image": "posts/20261211-1301.jpg",
+    "media_id": "18157619569547477",
+    "type": "news",
+    "format": "reels"
   }
 ]
