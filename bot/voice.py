@@ -90,8 +90,30 @@ def speakable(text: str) -> str:
 
 
 # ----------------------------------------------------------- ElevenLabs çağrısı
+FREE_FALLBACK = False      # bu çalışmada ücretsiz plan hazır sesine geçildi mi (atıf satırı için)
+_PLAN_ERRORS = ("ivc_not_permitted", "subscription_required", "voice_not_found", "voice_not_fount")
+
+
+def voice_id() -> str:
+    return config.ELEVENLABS_FREE_VOICE_ID if FREE_FALLBACK else (config.ELEVENLABS_VOICE_ID
+                                                                  or config.ELEVENLABS_FREE_VOICE_ID)
+
+
 def _tts_mp3(text: str) -> bytes:
-    url = f"https://api.elevenlabs.io/v1/text-to-speech/{config.ELEVENLABS_VOICE_ID}"
+    global FREE_FALLBACK
+    try:
+        return _tts_request(text)
+    except RuntimeError as exc:
+        if FREE_FALLBACK or voice_id() == config.ELEVENLABS_FREE_VOICE_ID or \
+                not any(e in str(exc) for e in _PLAN_ERRORS):
+            raise
+        log.warning("Ses kimliği bu planda kullanılamıyor; ücretsiz hazır sese geçiliyor.")
+        FREE_FALLBACK = True
+        return _tts_request(text)
+
+
+def _tts_request(text: str) -> bytes:
+    url = f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id()}"
     body = {"text": text, "model_id": config.ELEVENLABS_MODEL,
             "voice_settings": {"stability": 0.55, "similarity_boost": 0.75, "style": 0.15,
                                "use_speaker_boost": True}}
@@ -116,7 +138,7 @@ def _mp3_to_pcm(mp3: bytes, ffmpeg: str) -> bytes:
 def _cached_mp3(text: str) -> bytes:
     """Her seferinde aynı olan metinler (ör. kapanış cümlesi) yalnızca bir kez seslendirilir;
     ses dosyası state/ klasöründe saklanır ve sonraki videolarda kredi harcanmaz."""
-    key = hashlib.sha1(f"{config.ELEVENLABS_VOICE_ID}|{config.ELEVENLABS_MODEL}|{text}".encode()).hexdigest()[:12]
+    key = hashlib.sha1(f"{voice_id()}|{config.ELEVENLABS_MODEL}|{text}".encode()).hexdigest()[:12]
     path = config.STATE_DIR / f"tts-{key}.mp3"
     if path.exists():
         log.info("Kapanış seslendirmesi önbellekten alındı (kredi harcanmadı).")
@@ -131,7 +153,7 @@ def synthesize(segments: list[str], ffmpeg: str, gap: float = 0.25,
                cache_last: bool = False) -> tuple[bytes, list[float]] | None:
     """Sahne metinlerini seslendirir. (tek parça WAV, her sahnenin süresi) döner.
     cache_last: son sahne (kapanış cümlesi) önbellekten kullanılır."""
-    if not (config.ELEVENLABS_API_KEY and config.ELEVENLABS_VOICE_ID):
+    if not config.ELEVENLABS_API_KEY:
         log.info("ElevenLabs anahtarı/ses kimliği yok, Reels sessiz üretilecek.")
         return None
     pcm, durations, charged = b"", [], 0

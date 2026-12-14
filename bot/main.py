@@ -160,7 +160,9 @@ def build_caption(post: dict) -> str:
         f"Kaynak: {post['source_name']}",
         config.DISCLAIMER,
     ]
-    if post.get("voiced") and config.ELEVENLABS_ATTRIBUTION:
+    from . import voice
+    if post.get("voiced") and (config.ELEVENLABS_ATTRIBUTION or voice.FREE_FALLBACK
+                               or voice.voice_id() == config.ELEVENLABS_FREE_VOICE_ID):
         lines.append(config.ATTRIBUTION_LINE)
     lines += ["", build_hashtags(post)]
     return "\n".join(lines)

@@ -80,6 +80,9 @@ REELS_SLOTS = os.getenv("REELS_SLOTS") or _ALL_NEWS_SLOTS
 # ElevenLabs seslendirme (anahtar yoksa video sessiz üretilir)
 ELEVENLABS_API_KEY = os.getenv("ELEVENLABS_API_KEY", "")
 ELEVENLABS_VOICE_ID = os.getenv("ELEVENLABS_VOICE_ID", "")
+# Ücretsiz planda klonlanmış ses kullanılamaz; bu durumda otomatik olarak bu hazır (premade) sese geçilir.
+# Varsayılan: "Brian" (derin, anlatıcı tonu). GitHub > Variables > ELEVENLABS_FREE_VOICE_ID ile değiştirilebilir.
+ELEVENLABS_FREE_VOICE_ID = os.getenv("ELEVENLABS_FREE_VOICE_ID") or "nPczCjzI2devNBz1zQrb"
 ELEVENLABS_MODEL = os.getenv("ELEVENLABS_MODEL") or "eleven_flash_v2_5"   # en ekonomik model
 # Seslendirilecek Reels saatleri ("gün-saat"; "*" = her gün). Diğer Reels sessiz çıkar.
 # Varsayılan: TÜM Reels sesli (ayda ~99 Reels × ~65 kredi ≈ 6.500 kredi)
