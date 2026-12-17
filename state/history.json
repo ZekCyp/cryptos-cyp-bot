@@ -2098,5 +2098,15 @@
     "media_id": "18124322816094384",
     "type": "news",
     "format": "reels"
+  },
+  {
+    "ts": "2026-12-17T06:02:20.926035+00:00",
+    "link": "",
+    "title": "Kapanış özeti 2026-12-16",
+    "headline": "DÜNÜ NASIL KAPATTIK · 16 ARALIK ÇARŞAMBA",
+    "image": "posts/20261217-0901.jpg",
+    "media_id": "18156466369564656",
+    "type": "rates",
+    "format": "reels"
   }
 ]
