@@ -2118,5 +2118,15 @@
     "media_id": "17985311748140145",
     "type": "news",
     "format": "reels"
+  },
+  {
+    "ts": "2026-12-17T15:12:50.190391+00:00",
+    "link": "https://www.haberturk.com/ekonomi/avrupa-merkez-bankasi-ndan-faiz-artirimi-3935767",
+    "title": "Avrupa Merkez Bankası'ndan faiz artırımı",
+    "headline": "AVRUPA MERKEZ BANKASI POLİTİKA FAİZİNİ 25 BAZ PUAN ARTIRDI",
+    "image": "posts/20261217-1801.jpg",
+    "media_id": "18087027143373094",
+    "type": "news",
+    "format": "reels"
   }
 ]
