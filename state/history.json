@@ -2158,5 +2158,15 @@
     "media_id": "18227391523352844",
     "type": "news",
     "format": "reels"
+  },
+  {
+    "ts": "2026-12-18T15:12:40.597674+00:00",
+    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron",
+    "title": "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
+    "headline": "JAPONYA MERKEZ BANKASI FAİZ ARTIRDI BITCOIN GERİLEDİ",
+    "image": "posts/20261218-1801.jpg",
+    "media_id": "17883268251633301",
+    "type": "news",
+    "format": "reels"
   }
 ]
