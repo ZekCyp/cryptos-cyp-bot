@@ -2188,5 +2188,15 @@
     "media_id": "18130782413315988",
     "type": "rates",
     "format": "reels"
+  },
+  {
+    "ts": "2026-12-19T10:05:37.475236+00:00",
+    "link": "https://www.haberturk.com/ekonomi/hepsiburada-nasdaq-borsasindan-gonullu-olarak-cikma-karari-aldi-3936203",
+    "title": "Hepsiburada, Nasdaq borsasından çıkma kararı aldı",
+    "headline": "HEPSİBURADA NASDAQ BORSASINDAN ÇIKMA KARARI ALDI",
+    "image": "posts/20261219-1301.jpg",
+    "media_id": "17945329956407521",
+    "type": "news",
+    "format": "reels"
   }
 ]
