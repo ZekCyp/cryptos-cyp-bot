@@ -2178,5 +2178,15 @@
     "media_id": "18095221019701965",
     "type": "news",
     "format": "reels"
+  },
+  {
+    "ts": "2026-12-19T06:03:00.718151+00:00",
+    "link": "",
+    "title": "Kapanış özeti 2026-12-18",
+    "headline": "DÜNÜ NASIL KAPATTIK · 18 ARALIK CUMA",
+    "image": "posts/20261219-0901.jpg",
+    "media_id": "18130782413315988",
+    "type": "rates",
+    "format": "reels"
   }
 ]
