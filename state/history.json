@@ -2228,5 +2228,15 @@
     "media_id": "18038652251916789",
     "type": "news",
     "format": "reels"
+  },
+  {
+    "ts": "2026-12-20T15:09:22.801739+00:00",
+    "link": "https://www.bloomberght.com/wall-street-in-buyuk-hayal-kirikligi-cin-hisseleri-3798326",
+    "title": "Wall Street'in büyük hayal kırıklığı: Çin hisseleri",
+    "headline": "WALL STREET'İN ÇİN BORSA BEKLENTİLERİ HAYAL KIRIKLIĞI YARATTI",
+    "image": "posts/20261220-1801.jpg",
+    "media_id": "18094334000313621",
+    "type": "news",
+    "format": "reels"
   }
 ]
