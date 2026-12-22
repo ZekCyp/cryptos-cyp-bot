@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-10-23T17:03:28.697177+00:00",
-    "link": "https://decrypt.co/381700/bitcoin-etfs-bleed-october-turns-red-again",
-    "title": "Bitcoin ETFs Bleed $636 Million as October Turns Red Again",
-    "headline": "SPOT BITCOIN ETF'LERİNDE AYLIK AKIŞLAR NEGATİFE DÖNDÜ",
-    "image": "posts/20261023-2003.jpg",
-    "media_id": "18094360079190589"
-  },
-  {
     "ts": "2026-10-23T19:34:54.829911+00:00",
     "link": "https://cointelegraph.com/news/sec-adds-tokenized-securities-to-2027-examination-priorities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "title": "SEC flags tokenization as high-risk area in 2027 market examinations",
@@ -2306,6 +2298,16 @@
     "headline": "ASGARİ ÜCRET TESPİT KOMİSYONU ÜÇÜNCÜ TOPLANTISI BAŞLADI",
     "image": "posts/20261222-1801.jpg",
     "media_id": "18238368604323925",
+    "type": "news",
+    "format": "reels"
+  },
+  {
+    "ts": "2026-12-22T18:07:30.190201+00:00",
+    "link": "https://www.haberturk.com/ekonomi/son-dakika-2027-yili-asgari-ucreti-aciklandi-3936992",
+    "title": "Asgari ücret toplantısı sona erdi! Bakan Işıkhan'dan açıklama",
+    "headline": "2027 YILI ASGARİ ÜCRETİ AÇIKLANDI",
+    "image": "posts/20261222-2101.jpg",
+    "media_id": "18047444012639096",
     "type": "news",
     "format": "reels"
   }
