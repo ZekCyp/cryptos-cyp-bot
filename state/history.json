@@ -1,14 +1,5 @@
 [
   {
-    "ts": "2026-10-25T15:01:54.079347+00:00",
-    "link": "https://decrypt.co/381777/bitcoin-etfs-snap-two-week-losing-streak-despite-late-week-slide",
-    "title": "Bitcoin ETFs Snap Two-Week Losing Streak Despite Late-Week Slide",
-    "headline": "SPOT BITCOIN ETF'LERİNDE İKİ HAFTALIK DÜŞÜŞ SERİSİ SON BULDU",
-    "image": "posts/20261025-1801.jpg",
-    "media_id": "17929539831181657",
-    "type": "news"
-  },
-  {
     "ts": "2026-10-25T18:01:57.669520+00:00",
     "link": "https://www.tomshardware.com/pc-components/gpus/nvidia-discusses-usd2-000-per-gpu-annual-software-fee-for-running-agents-on-ai-infrastructure-firm-already-charges-more-than-twice-that-amount-for-its-ai-enterprise-software-platform",
     "title": "Nvidia discusses $2,000-per-GPU annual fee for software that 'runs agents on AI factories'",
@@ -2301,6 +2292,16 @@
     "headline": "MSB S-400 SAHİPLİĞİNDEN ÇIKMA SÜRECİNİ BAŞLATTIĞINI DUYURDU",
     "image": "posts/20261224-1301.jpg",
     "media_id": "18181202008455633",
+    "type": "news",
+    "format": "reels"
+  },
+  {
+    "ts": "2026-12-24T15:07:27.738829+00:00",
+    "link": "https://www.bloomberght.com/rosatom-akkuyu-da-fiziksel-baslatma-asamasina-gecilecek-3798743",
+    "title": "Rosatom: Akkuyu'da fiziksel başlatma aşamasına geçilecek",
+    "headline": "AKKUYU NÜKLEER SANTRALİ'NDE FİZİKSEL BAŞLATMA SÜRECİ BAŞLIYOR",
+    "image": "posts/20261224-1801.jpg",
+    "media_id": "18162999187521846",
     "type": "news",
     "format": "reels"
   }
