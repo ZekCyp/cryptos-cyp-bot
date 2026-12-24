@@ -1,14 +1,5 @@
 [
   {
-    "ts": "2026-10-25T06:01:13.415526+00:00",
-    "link": "",
-    "title": "Günlük kur tablosu 2026-10-25",
-    "headline": "GÜNAYDIN · 25 EKİM PAZAR",
-    "image": "posts/20261025-0900.jpg",
-    "media_id": "18109337576240936",
-    "type": "rates"
-  },
-  {
     "ts": "2026-10-25T10:04:47.286154+00:00",
     "link": "https://www.cnbc.com/2026/10/24/france-riots-paris-unrest-debt-budget.html",
     "title": "What next for France as riots rattle markets? Three questions facing investors ahead of more protests",
@@ -2300,6 +2291,16 @@
     "image": "posts/20261223-2101.jpg",
     "media_id": "17922912549545756",
     "type": "news",
+    "format": "reels"
+  },
+  {
+    "ts": "2026-12-24T06:02:36.142398+00:00",
+    "link": "",
+    "title": "Kapanış özeti 2026-12-23",
+    "headline": "DÜNÜ NASIL KAPATTIK · 23 ARALIK ÇARŞAMBA",
+    "image": "posts/20261224-0901.jpg",
+    "media_id": "18013861679782661",
+    "type": "rates",
     "format": "reels"
   }
 ]
