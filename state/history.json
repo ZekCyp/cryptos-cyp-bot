@@ -1,14 +1,5 @@
 [
   {
-    "ts": "2026-10-26T10:02:03.916480+00:00",
-    "link": "https://www.cnbc.com/2026/10/26/spacex-closes-40-billion-debt-deal-for-ai-chips-elon-musk-.html",
-    "title": "SpaceX closes $40 billion debt deal for AI chips, Elon Musk says",
-    "headline": "SPACEX YAPAY ZEKA ÇİPLERİ İÇİN MİLYARLARCA DOLAR BORÇLANDI",
-    "image": "posts/20261026-1301.jpg",
-    "media_id": "18090413672682878",
-    "type": "news"
-  },
-  {
     "ts": "2026-10-26T15:06:28.158533+00:00",
     "link": "https://www.cnbc.com/2026/10/26/meta-stock-offering-ai.html",
     "title": "Meta announces $95 billion stock offering to fund AI expansion",
@@ -2305,6 +2296,16 @@
     "image": "posts/20261225-0901.jpg",
     "media_id": "18148602820667904",
     "type": "rates",
+    "format": "reels"
+  },
+  {
+    "ts": "2026-12-25T10:07:08.653700+00:00",
+    "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+    "headline": "ABD SPOT BITCOIN ETF'LERİNE NOEL ARİFESİNDE 282 MİLYON DOLAR GİRİŞ",
+    "image": "posts/20261225-1301.jpg",
+    "media_id": "17974727229224807",
+    "type": "news",
     "format": "reels"
   }
 ]
