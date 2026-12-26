@@ -1,14 +1,5 @@
 [
   {
-    "ts": "2026-10-27T06:01:18.176453+00:00",
-    "link": "",
-    "title": "Günlük kur tablosu 2026-10-27",
-    "headline": "GÜNAYDIN · 27 EKİM SALI",
-    "image": "posts/20261027-0901.jpg",
-    "media_id": "17907996093664302",
-    "type": "rates"
-  },
-  {
     "ts": "2026-10-27T10:04:09.753370+00:00",
     "link": "https://cointelegraph.com/markets/bitcoin-etf-rebound-110-million-btc-dip-below-80k?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "title": "Bitcoin ETFs claw back $110M after $774M exit",
@@ -2309,5 +2300,15 @@
     "media_id": "18112715669365560",
     "type": "news",
     "format": "reels"
+  },
+  {
+    "ts": "2026-12-26T06:04:25.663477+00:00",
+    "link": "https://www.haberturk.com/ekonomi/bakan-bolat-turkiye-nin-yilliklandirilmis-mal-ihracatinin-287-milyar-dolara-ulastigini-acikladi-3937898",
+    "title": "İhracatta 287 milyar dolarlık rekor",
+    "headline": "TÜRKİYE'NİN YILLIKLANDIRILMIŞ İHRACATI REKOR TAZMİN ETTİ",
+    "image": "posts/20261226-0901.jpg",
+    "media_id": "18063931202653556",
+    "type": "news",
+    "format": "post"
   }
 ]
