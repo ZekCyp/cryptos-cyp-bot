@@ -1,14 +1,5 @@
 [
   {
-    "ts": "2026-10-27T18:02:10.908458+00:00",
-    "link": "https://www.cnbc.com/2026/10/27/ripple-strikes-deal-with-robinhood-to-expand-its-rlusd-digital-dollar.html",
-    "title": "Ripple strikes deal with Robinhood to expand its RLUSD digital dollar",
-    "headline": "RIPPLE VE ROBINHOOD ARASINDA RLUSD İŞ BİRLİĞİ",
-    "image": "posts/20261027-2101.jpg",
-    "media_id": "18128503741812883",
-    "type": "news"
-  },
-  {
     "ts": "2026-10-28T06:01:23.100213+00:00",
     "link": "",
     "title": "Kapanış özeti 2026-10-27",
@@ -2310,6 +2301,16 @@
     "headline": "REKABET KURULU YİYECEK VE İÇECEK SEKTÖRÜNDE SORUŞTURMA BAŞLATTI",
     "image": "posts/20261226-1801.jpg",
     "media_id": "17894910666689189",
+    "type": "news",
+    "format": "reels"
+  },
+  {
+    "ts": "2026-12-26T18:08:12.187515+00:00",
+    "link": "https://coin-turk.com/abd-spot-xrp-etflerine-24-aralikta-443-milyon-dolar-giris-oldu?utm_source=rss&utm_medium=rss&utm_campaign=abd-spot-xrp-etflerine-24-aralikta-443-milyon-dolar-giris-oldu",
+    "title": "ABD spot XRP ETF’lerine 24 Aralık’ta 4,43 milyon dolar giriş oldu",
+    "headline": "ABD SPOT XRP ETF'LERİNE MİLYONLUK SERMAYE GİRİŞİ",
+    "image": "posts/20261226-2101.jpg",
+    "media_id": "17888256540629606",
     "type": "news",
     "format": "reels"
   }
