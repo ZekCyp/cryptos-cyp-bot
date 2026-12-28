@@ -1,14 +1,5 @@
 [
   {
-    "ts": "2026-10-29T06:01:26.621047+00:00",
-    "link": "",
-    "title": "Kapanış özeti 2026-10-28",
-    "headline": "DÜNÜ NASIL KAPATTIK · 28 EKİM ÇARŞAMBA",
-    "image": "posts/20261029-0900.jpg",
-    "media_id": "18111491441617866",
-    "type": "rates"
-  },
-  {
     "ts": "2026-10-29T10:06:11.792915+00:00",
     "link": "https://cointelegraph.com/markets/bitcoin-etf-137-million-october-back-green?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "title": "Bitcoin ETFs add $137M, pushing October back into the green",
@@ -2315,6 +2306,16 @@
     "headline": "SK HYNIX ÇİP YARIŞINDA ERKEN SERİ ÜRETİME GEÇTİ",
     "image": "posts/20261227-2101.jpg",
     "media_id": "17953259271072078",
+    "type": "news",
+    "format": "reels"
+  },
+  {
+    "ts": "2026-12-28T06:07:08.290748+00:00",
+    "link": "https://coin-turk.com/bitcoinde-cifte-baski-mt-gox-coinleri-hareketlendi-cip-gerilimi-fiyati-vurdu?utm_source=rss&utm_medium=rss&utm_campaign=bitcoinde-cifte-baski-mt-gox-coinleri-hareketlendi-cip-gerilimi-fiyati-vurdu",
+    "title": "Bitcoin’de çifte baskı: Mt. Gox coinleri hareketlendi, çip gerilimi fiyatı vurdu",
+    "headline": "BITCOIN 48.500 DOLARIN ALTINDA: ÇİP KISITLAMALARI VE MT. GOX BASKISI",
+    "image": "posts/20261228-0901.jpg",
+    "media_id": "18142067632662009",
     "type": "news",
     "format": "reels"
   }
