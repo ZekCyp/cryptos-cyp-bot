@@ -1,14 +1,5 @@
 [
   {
-    "ts": "2026-10-30T06:01:18.599719+00:00",
-    "link": "",
-    "title": "Kapanış özeti 2026-10-29",
-    "headline": "DÜNÜ NASIL KAPATTIK · 29 EKİM PERŞEMBE",
-    "image": "posts/20261030-0900.jpg",
-    "media_id": "18103152950454639",
-    "type": "rates"
-  },
-  {
     "ts": "2026-10-30T10:04:55.041727+00:00",
     "link": "https://www.bbc.co.uk/news/articles/cwg7xp8kx4v5o?at_medium=RSS&at_campaign=rss",
     "title": "Crypto giant Binance hit by $6.3bn hack suspected to be largest in history",
@@ -2320,6 +2311,16 @@
     "image": "posts/20261228-2101.jpg",
     "media_id": "18433843396145059",
     "type": "news",
+    "format": "reels"
+  },
+  {
+    "ts": "2026-12-29T06:02:29.241073+00:00",
+    "link": "",
+    "title": "Kapanış özeti 2026-12-28",
+    "headline": "DÜNÜ NASIL KAPATTIK · 28 ARALIK PAZARTESİ",
+    "image": "posts/20261229-0901.jpg",
+    "media_id": "18175576906480242",
+    "type": "rates",
     "format": "reels"
   }
 ]
