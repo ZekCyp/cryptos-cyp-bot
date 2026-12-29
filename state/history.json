@@ -1,14 +1,5 @@
 [
   {
-    "ts": "2026-10-30T10:04:55.041727+00:00",
-    "link": "https://www.bbc.co.uk/news/articles/cwg7xp8kx4v5o?at_medium=RSS&at_campaign=rss",
-    "title": "Crypto giant Binance hit by $6.3bn hack suspected to be largest in history",
-    "headline": "BINANCE SİSTEMLERİNE YÖNELİK 6,3 MİLYAR DOLARLIK SİBER SALDIRI GERÇEKLEŞTİ",
-    "image": "posts/20261030-1300.jpg",
-    "media_id": "18059023859796133",
-    "type": "news"
-  },
-  {
     "ts": "2026-10-30T15:05:52.023134+00:00",
     "link": "https://www.cnbc.com/2026/10/29/circle-tether-freeze-funds-impacted-by-potential-binance-security-issue.html",
     "title": "$6.3 billion Binance hack is largest crypto theft on record",
@@ -2321,6 +2312,16 @@
     "image": "posts/20261229-0901.jpg",
     "media_id": "18175576906480242",
     "type": "rates",
+    "format": "reels"
+  },
+  {
+    "ts": "2026-12-29T10:06:08.009353+00:00",
+    "link": "https://www.bloomberght.com/akaryakita-otomatik-otv-artisi-yapilmamasi-planlaniyor-3799139",
+    "title": "Akaryakıta otomatik ÖTV artışı yapılmaması planı",
+    "headline": "HAZİNE VE MALİYE BAKANLIĞI AKARYAKIT ÖTV ARTIŞINI DURDURMAYI PLANLIYOR",
+    "image": "posts/20261229-1301.jpg",
+    "media_id": "18131531500914855",
+    "type": "news",
     "format": "reels"
   }
 ]
