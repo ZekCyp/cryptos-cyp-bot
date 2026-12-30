@@ -1,14 +1,5 @@
 [
   {
-    "ts": "2026-10-31T18:06:07.043518+00:00",
-    "link": "https://www.bbc.co.uk/news/articles/ckpdg3ql4169o?at_medium=RSS&at_campaign=rss",
-    "title": "Crypto firm Binance covers 90% of losses after $6.3bn hack",
-    "headline": "BINANCE 6,3 MİLYAR DOLARLIK SİBER KAYBIN YÜZDE 90'INI KARŞILADI",
-    "image": "posts/20261031-2100.jpg",
-    "media_id": "18156126274523187",
-    "type": "news"
-  },
-  {
     "ts": "2026-11-01T06:03:04.832633+00:00",
     "link": "https://www.cnbc.com/2026/10/31/binance-hack-asset-coverage-withdrawals.html",
     "title": "Binance says 90% of $6.3 billion hack losses are now covered, plans to resume withdrawals Sunday",
@@ -2326,6 +2317,16 @@
     "headline": "EPDK, GÜN ÖNCESİ PİYASASI ELEKTRİK TAVAN FİYATINI YÜKSELTTİ",
     "image": "posts/20261230-1801.jpg",
     "media_id": "18168370486507055",
+    "type": "news",
+    "format": "reels"
+  },
+  {
+    "ts": "2026-12-30T18:06:10.949148+00:00",
+    "link": "https://coin-turk.com/bitcoin-50-bin-dolara-yaklasirken-gozler-fed-tutanaklarina-cevrildi?utm_source=rss&utm_medium=rss&utm_campaign=bitcoin-50-bin-dolara-yaklasirken-gozler-fed-tutanaklarina-cevrildi",
+    "title": "Bitcoin 50 bin dolara yaklaşırken gözler Fed tutanaklarına çevrildi",
+    "headline": "BITCOIN 50 BİN DOLAR SINIRINA YAKLAŞIRKEN GÖZLER FED TUTANAKLARINDA",
+    "image": "posts/20261230-2101.jpg",
+    "media_id": "17996962800077129",
     "type": "news",
     "format": "reels"
   }
