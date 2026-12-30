@@ -1,14 +1,5 @@
 [
   {
-    "ts": "2026-10-31T15:06:16.398728+00:00",
-    "link": "https://www.theblock.co/news/business/2026-10-31-chainalysis-says-hacker-using-offensive-agentic-techniques-accessed-its-customers-names-and-emails-432244",
-    "title": "Chainalysis says hacker using ‘offensive agentic techniques’ accessed its customers’ names and emails",
-    "headline": "CHAİNALYSİS SİSTEMLERİNE YAPAY ZEKA DESTEKLİ SIZMA GERÇEKLEŞTİ",
-    "image": "posts/20261031-1800.jpg",
-    "media_id": "18093443567692750",
-    "type": "news"
-  },
-  {
     "ts": "2026-10-31T18:06:07.043518+00:00",
     "link": "https://www.bbc.co.uk/news/articles/ckpdg3ql4169o?at_medium=RSS&at_campaign=rss",
     "title": "Crypto firm Binance covers 90% of losses after $6.3bn hack",
@@ -2325,6 +2316,16 @@
     "headline": "TÜİK VERİLERİNE GÖRE İŞSİZLİK ORANI YÜZDE 9,3 SEVİYESİNE YÜKSELDİ",
     "image": "posts/20261230-1301.jpg",
     "media_id": "18091076816718599",
+    "type": "news",
+    "format": "reels"
+  },
+  {
+    "ts": "2026-12-30T15:06:36.968557+00:00",
+    "link": "https://www.bloomberght.com/epdk-gun-oncesi-piyasasi-nda-elektrik-tavan-fiyatini-yuzde-66-7-artirdi-3799255",
+    "title": "EPDK, Gün Öncesi Piyasası'nda elektrik tavan fiyatını yüzde 66,7 artırdı",
+    "headline": "EPDK, GÜN ÖNCESİ PİYASASI ELEKTRİK TAVAN FİYATINI YÜKSELTTİ",
+    "image": "posts/20261230-1801.jpg",
+    "media_id": "18168370486507055",
     "type": "news",
     "format": "reels"
   }
