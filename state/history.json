@@ -1,23 +1,5 @@
 [
   {
-    "ts": "2026-10-30T18:06:31.548371+00:00",
-    "link": "https://www.cnbc.com/2026/10/30/amazon-intel-earnings-big-tech-ai-spending-concerns.html",
-    "title": "Intel stock heads for worst day in more than 50 years, wiping $12 billion off government's stake",
-    "headline": "INTEL HİSSELERİ ELLİNCİ YILIN EN SERT DÜŞÜŞÜNÜ YAŞADI",
-    "image": "posts/20261030-2100.jpg",
-    "media_id": "18003571478806960",
-    "type": "news"
-  },
-  {
-    "ts": "2026-10-31T06:01:19.789292+00:00",
-    "link": "",
-    "title": "Kapanış özeti 2026-10-30",
-    "headline": "DÜNÜ NASIL KAPATTIK · 30 EKİM CUMA",
-    "image": "posts/20261031-0900.jpg",
-    "media_id": "18154487860537308",
-    "type": "rates"
-  },
-  {
     "ts": "2026-10-31T10:01:54.215083+00:00",
     "link": "https://decrypt.co/382287/intel-stock-suffers-worst-crash-in-50-years-as-weak-forecast-overshadows-ai-chip-demand",
     "title": "Intel Stock Suffers Worst Crash in 50 Years as Weak Forecast Overshadows AI Chip Demand",
@@ -2333,6 +2315,16 @@
     "image": "posts/20261229-2101.jpg",
     "media_id": "17959759902315484",
     "type": "news",
+    "format": "reels"
+  },
+  {
+    "ts": "2026-12-30T06:02:55.680915+00:00",
+    "link": "",
+    "title": "Kapanış özeti 2026-12-29",
+    "headline": "DÜNÜ NASIL KAPATTIK · 29 ARALIK SALI",
+    "image": "posts/20261230-0901.jpg",
+    "media_id": "18143308621641529",
+    "type": "rates",
     "format": "reels"
   }
 ]
