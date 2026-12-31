@@ -2332,5 +2332,15 @@
     "media_id": "17972335320235493",
     "type": "news",
     "format": "reels"
+  },
+  {
+    "ts": "2026-12-31T18:06:02.985220+00:00",
+    "link": "https://www.haberturk.com/ekonomi/vergi-ve-harclar-yuzde-27-83-artti-yeni-tutarlar-1-ocak-ta-yururluge-girecek-3939273",
+    "title": "2027'de vergi ve harçlarda yeni dönem",
+    "headline": "VERGİ VE HARÇLARDA YENİ DÖNEM BAŞLIYOR",
+    "image": "posts/20261231-2101.jpg",
+    "media_id": "18078873617491108",
+    "type": "news",
+    "format": "reels"
   }
 ]
