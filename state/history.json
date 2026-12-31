@@ -1,23 +1,5 @@
 [
   {
-    "ts": "2026-11-01T10:08:51.170845+00:00",
-    "link": "https://cointelegraph.com/news/binance-says-phase-one-of-withdrawals-opens-after-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "title": "Binance says phase one of withdrawals opens after $6.3B hack",
-    "headline": "BINANCE MİLYARLIK HACK SONRASI ÇEKİM İŞLEMLERİNİ BAŞLATTI",
-    "image": "posts/20261101-1300.jpg",
-    "media_id": "18158349298517311",
-    "type": "news"
-  },
-  {
-    "ts": "2026-11-01T15:03:21.383571+00:00",
-    "link": "https://www.tomshardware.com/tech-industry/data-centers/sam-altman-travels-to-south-korea-to-meet-samsung-leadership-to-secure-more-ram-for-data-centers-amid-crushing-shortages-openai-ceo-meets-samsung-leadership-to-discuss-future-ai-data-centers",
-    "title": "Sam Altman meets with Samsung leadership to secure more RAM for data centers amid crushing shortages",
-    "headline": "OPENAI LİDERİ SAMSUNG İLE BELLEK ARZI İÇİN GÖRÜŞTÜ",
-    "image": "posts/20261101-1800.jpg",
-    "media_id": "18100294346541368",
-    "type": "news"
-  },
-  {
     "ts": "2026-11-01T18:06:41.947907+00:00",
     "link": "https://decrypt.co/382309/bitcoin-etf-investors-exits-record-binance-hack",
     "title": "Bitcoin ETF Investors Head for the Exits After Record Binance Hack",
@@ -2338,6 +2320,16 @@
     "headline": "ABD TAHVİL FAİZLERİ YILIN ZİRVESİNDE",
     "image": "posts/20261231-1301.jpg",
     "media_id": "18134260280476528",
+    "type": "news",
+    "format": "reels"
+  },
+  {
+    "ts": "2026-12-31T15:08:51.167982+00:00",
+    "link": "https://www.aa.com.tr/tr/ekonomi/petrol-fiyatlari-orta-doguda-artan-arz-endiseleriyle-yuzde-5-yukseldi/4177119",
+    "title": "Petrol fiyatları, Orta Doğu'da artan arz endişeleriyle yüzde 5 yükseldi",
+    "headline": "ORTA DOĞU GERİLİMİYLE BRENT PETROL YÜZDE 5,6 YÜKSELDİ",
+    "image": "posts/20261231-1801.jpg",
+    "media_id": "17972335320235493",
     "type": "news",
     "format": "reels"
   }
